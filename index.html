@@ -6,7 +6,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>FastKaraMaker - Timing lyrics and making karaoke videos</title>
+    <title>FastKaraMaker</title>
+
+    <meta name="description" content="A simple tool for timing lyrics and creating karaoke videos.">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -16,89 +18,317 @@
     <header class="hero">
 
         <div class="hero-content">
+
             <h1>FastKaraMaker</h1>
 
             <p>
                 A simple tool for timing lyrics and creating karaoke videos.
             </p>
 
-            <button class="download-button">
-                Downloads
-                <span>⌄</span>
-            </button>
+            <div class="download-container">
+
+                <button
+                    class="download-button"
+                    id="download-button"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="download-menu"
+                >
+                    <span class="download-label">Downloads</span>
+
+                    <span class="download-divider"></span>
+
+                    <span class="download-arrow">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6"/>
+                        </svg>
+                    </span>
+                </button>
+
+                <div class="download-menu" id="download-menu" hidden>
+
+                    <p class="download-note">
+                        Note: “All” means the file is compatible with both x64 and ARM64 architectures.
+                    </p>
+
+                    <div class="download-section">Linux</div>
+
+                    <div class="download-description">
+                        <strong>AppImage</strong>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="appimage,x86_64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="appimage,aarch64" class="download-item">
+                        ARM64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-separator"></div>
+
+                    <div class="download-description">
+                        <strong>Debian / Debian-based</strong>
+                        <span>CaramOS, Linux Mint, Ubuntu, ...</span>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".deb,amd64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".deb,arm64" class="download-item">
+                        ARM64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-separator"></div>
+
+                    <div class="download-description">
+                        <strong>Fedora / Fedora-based</strong>
+                        <span>Bazzite, Nobara, ...</span>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".rpm" class="download-item">
+                        All
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-separator"></div>
+
+                    <div class="download-description">
+                        <strong>Arch / Arch-based</strong>
+                        <span>CachyOS, EndeavourOS, ...</span>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".pkg.tar.zst" class="download-item">
+                        All
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-section">Windows Installer</div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="setup,.exe,x64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="setup,.exe,arm64" class="download-item">
+                        ARM64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-section">Windows Portable</div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="portable,.zip,x64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="portable,.zip,arm64" class="download-item">
+                        ARM64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                </div>
+
+            </div>
 
             <div class="platform-availability">
+
                 <span>Available for</span>
 
-                <!-- Windows -->
-                <div class="platform-icon" title="Windows">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path fill="currentColor" d="M1 4.5L10.5 3.2V11H1V4.5ZM12 3L23 1.5V11H12V3ZM1 12.5H10.5V20.3L1 19V12.5ZM12 12.5H23V22.5L12 21V12.5Z"/>
-                    </svg>
-                </div>
-
-                <!-- Linux Tux -->
-                <div class="platform-icon" title="Linux">
+                <span class="platform-icon" title="Linux">
                     <img src="svg/Tux_Monochrome.svg" alt="Linux">
-                </div>
+                </span>
+
+                <span class="platform-icon" title="Windows">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M1 4.5 10 3.2v8.2H1V4.5Zm10.2-1.5L23 1v10.4H11.2V3Zm0 9.5H23V23l-11.8-1.7v-8.8ZM1 12.5h9v8.3L1 19.5v-7Z"/>
+                    </svg>
+                </span>
+
+
             </div>
+
+            <p class="latest-version">Latest version: 0.1.1-beta1</p>
+
         </div>
 
         <div class="hero-image">
             <img
-                id="screenshot"
                 src="images/big_banner_1.png"
-                alt="FastKaraMaker Application Screenshot"
-                title="Click to view full size"
+                alt="FastKaraMaker application screenshot"
+                id="hero-screenshot"
+                tabindex="0"
             >
         </div>
 
     </header>
 
-    <main>
-    </main>
-
-    <!-- Image Lightbox -->
     <div class="lightbox" id="lightbox" hidden>
 
         <button
             class="lightbox-close"
             id="lightbox-close"
+            type="button"
             aria-label="Close image"
         >
             &times;
         </button>
 
         <img
+            src="images/big_banner_1.png"
+            alt="FastKaraMaker screenshot enlarged"
             id="lightbox-image"
-            src=""
-            alt="FastKaraMaker Full Screenshot"
         >
 
     </div>
 
     <script>
-        const screenshot = document.getElementById("screenshot");
+
+        // Auto-fill download links from the newest GitHub release (pre-release included)
+
+        const RELEASES_API = "https://api.github.com/repos/TranThanhDuy1401/FastKaraMaker/releases?per_page=1";
+
+        async function loadDownloadLinks() {
+            try {
+                const response = await fetch(RELEASES_API);
+
+                if (!response.ok) {
+                    throw new Error("GitHub API error: " + response.status);
+                }
+
+                const releases = await response.json();
+
+                if (releases.length === 0) {
+                    return;
+                }
+
+                const assets = releases[0].assets;
+
+                document.querySelectorAll("a[data-match]").forEach((link) => {
+                    const keywords = link.dataset.match.split(",");
+
+                    const asset = assets.find((item) => {
+                        const fileName = item.name.toLowerCase();
+                        return keywords.every((word) => fileName.includes(word));
+                    });
+
+                    if (asset) {
+                        link.href = asset.browser_download_url;
+                    }
+                });
+            } catch (error) {
+                console.error("Could not load download links:", error);
+            }
+        }
+
+        loadDownloadLinks();
+
+        // Download Dropdown
+
+        const downloadButton = document.getElementById("download-button");
+        const downloadMenu = document.getElementById("download-menu");
+
+        function toggleDownloadMenu() {
+            const isOpen = !downloadMenu.hidden;
+
+            downloadMenu.hidden = isOpen;
+            downloadButton.setAttribute("aria-expanded", String(!isOpen));
+        }
+
+        function closeDownloadMenu() {
+            downloadMenu.hidden = true;
+            downloadButton.setAttribute("aria-expanded", "false");
+        }
+
+        downloadButton.addEventListener("click", (event) => {
+            event.stopPropagation();
+            toggleDownloadMenu();
+        });
+
+        downloadMenu.addEventListener("click", (event) => {
+            if (event.target.closest("a")) {
+                closeDownloadMenu();
+            }
+        });
+
+        document.addEventListener("click", (event) => {
+            if (!event.target.closest(".download-container")) {
+                closeDownloadMenu();
+            }
+        });
+
+
+        // Image Lightbox
+
+        const heroScreenshot = document.getElementById("hero-screenshot");
         const lightbox = document.getElementById("lightbox");
-        const lightboxImage = document.getElementById("lightbox-image");
-        const closeButton = document.getElementById("lightbox-close");
+        const lightboxClose = document.getElementById("lightbox-close");
 
         function openLightbox() {
-            lightboxImage.src = screenshot.src;
             lightbox.hidden = false;
             document.body.style.overflow = "hidden";
-            closeButton.focus();
         }
 
         function closeLightbox() {
             lightbox.hidden = true;
             document.body.style.overflow = "";
-            screenshot.focus();
         }
 
-        screenshot.addEventListener("click", openLightbox);
+        heroScreenshot.addEventListener("click", openLightbox);
 
-        closeButton.addEventListener("click", closeLightbox);
+        heroScreenshot.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openLightbox();
+            }
+        });
+
+        lightboxClose.addEventListener("click", closeLightbox);
 
         lightbox.addEventListener("click", (event) => {
             if (event.target === lightbox) {
@@ -107,12 +337,15 @@
         });
 
         document.addEventListener("keydown", (event) => {
-            if (event.key === "Escape" && !lightbox.hidden) {
-                closeLightbox();
+            if (event.key === "Escape") {
+                closeDownloadMenu();
+
+                if (!lightbox.hidden) {
+                    closeLightbox();
+                }
             }
         });
     </script>
 
 </body>
-
 </html>
