@@ -98,7 +98,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: var(--background);
+    background: var(--features-bg);
     color: var(--text-primary);
 }
 
@@ -110,12 +110,16 @@ body {
     justify-content: space-between;
     gap: 20px;
 
-    width: 100%;
-    min-height: 380px;
+    width: calc(100% - 48px);
+    min-height: 300px;
 
-    padding: 50px 7%;
+    margin: 24px;
+    padding: 100px 7%;
 
     background: var(--banner-background);
+
+    border: 1px solid var(--border);
+    border-radius: 28px;
 
     overflow-x: clip;
 }
@@ -415,7 +419,7 @@ body {
 
 .hero-image {
     flex: 1;
-    max-width: 728px;
+    max-width: 640px;
 
     animation: heroFromRight 0.5s ease-in-out 0.15s backwards;
 }
@@ -550,8 +554,12 @@ body {
         flex-direction: column;
         align-items: flex-start;
 
-        padding: 40px 6%;
-        gap: 35px;
+        width: calc(100% - 24px);
+        margin: 12px;
+        padding: 30px 6%;
+        gap: 28px;
+
+        border-radius: 22px;
     }
 
     .hero-content {
@@ -599,7 +607,6 @@ body {
 
     padding: 90px max(7%, calc((100% - 1100px) / 2)) 110px;
 
-    background: var(--features-bg);
 }
 
 .section-title {
@@ -959,5 +966,23 @@ body {
         translate: none;
         scale: none;
         transition: none;
+    }
+}
+
+
+/* Three short cards in a row */
+
+.feature-trio {
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 901px) {
+    .feature-trio {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+
+    .feature-trio article {
+        padding: 32px;
     }
 }
