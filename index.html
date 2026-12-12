@@ -11,6 +11,11 @@
 
     <meta name="description" content="A simple tool for timing lyrics and creating karaoke videos.">
 
+    <link rel="canonical" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/">
+    <link rel="alternate" hreflang="en" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/">
+    <link rel="alternate" hreflang="vi" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/vi/">
+    <link rel="alternate" hreflang="x-default" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/">
+
     <link rel="stylesheet" href="style.css">
 
     <style>
@@ -50,6 +55,8 @@
 
 <body>
 
+    <a class="lang-switch" href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+
     <header class="hero">
 
         <div class="hero-content">
@@ -85,6 +92,10 @@
                     <p class="download-note">
                         Note: “All” means the file is compatible with both x64 and ARM64 architectures.
                     </p>
+
+                    <div class="download-columns">
+
+                    <div class="download-column">
 
                     <div class="download-section">Linux</div>
 
@@ -167,7 +178,15 @@
                         </svg>
                     </a>
 
-                    <div class="download-section">Windows Installer</div>
+                    </div>
+
+                    <div class="download-column">
+
+                    <div class="download-section">Windows</div>
+
+                    <div class="download-description">
+                        <strong>Installer</strong>
+                    </div>
 
                     <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="setup,.exe,x64" class="download-item">
                         x64
@@ -187,7 +206,11 @@
                         </svg>
                     </a>
 
-                    <div class="download-section">Windows Portable</div>
+                    <div class="download-separator"></div>
+
+                    <div class="download-description">
+                        <strong>Portable</strong>
+                    </div>
 
                     <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="portable,.zip,x64" class="download-item">
                         x64
@@ -206,6 +229,10 @@
                             <path d="M12 15V3"/>
                         </svg>
                     </a>
+
+                    </div>
+
+                    </div>
 
                 </div>
 
@@ -275,7 +302,7 @@
 
         <article class="feature-row reverse" data-reveal="right">
             <div class="feature-text">
-                <h3>Syllable Separation</h3>
+                <h3>Syllables Separation</h3>
                 <p>
                     Use <code>/</code> in lyrics to separate syllables of a word.
                 </p>
@@ -313,8 +340,8 @@
         <article class="feature-center" data-reveal="left">
             <h3>Countdown Indicator</h3>
             <p>
-                Shows a countdown signal for lyrics lines, usually used for the first line or after a break.
-                Countdown Indicator has two types: a line of circles, or a circle with countdown numbers.
+                Shows a countdown signal for lyrics lines, usually be used for the first line or after a break.
+                Countdown Indicator has three types: a line of circles, a circle with countdown numbers or a line of an custom image.
             </p>
             <div class="feature-gallery">
                 <img src="images/countdown1.png" alt="Countdown indicator with a line of circles" loading="lazy" class="zoomable" tabindex="0">
@@ -349,7 +376,7 @@
                 <h3>Export Video Overlay</h3>
                 <p>
                     It should be used when you only want the lyrics overlay. This exports only the lyrics overlay
-                    as a video with alpha (or a video with a key color). Suitable for moving the video to another
+                    as a video with alpha or a video with a key color. Suitable for moving the video to another
                     video editing program. (ProRes 4444 is the best choice)
                 </p>
             </article>
@@ -370,6 +397,25 @@
                 <p>
                     Import a video to use as a background. This should be used with the "Export Video" feature
                     (not "Export Video Overlay").
+                </p>
+            </article>
+            <article data-reveal="up" style="--reveal-delay: 0.15s">
+                <h3>Import Image</h3>
+                <p>
+                    Import an image to use as a background.
+                </p>
+            </article>
+            <article data-reveal="up" style="--reveal-delay: 0.3s">
+                <h3>Import Logo Image</h3>
+                <p>
+                    Same as Import Image, but its layer is on top of everything else (video and image),
+                    suitable for using as a logo.
+                </p>
+            </article>
+            <article data-reveal="up">
+                <h3>Right To Left Reading Order</h3>
+                <p>
+                    The text will swipe from the opposite direction (right to left), useful for some special languages.
                 </p>
             </article>
             <article data-reveal="up" style="--reveal-delay: 0.15s">

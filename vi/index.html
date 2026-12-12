@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script>document.documentElement.classList.add("js");</script>
+
+    <title>FastKaraMaker</title>
+
+    <meta name="description" content="Công cụ đơn giản để canh thời gian lời bài hát và tạo video karaoke.">
+
+    <link rel="canonical" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/vi/">
+    <link rel="alternate" hreflang="en" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/">
+    <link rel="alternate" hreflang="vi" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/vi/">
+    <link rel="alternate" hreflang="x-default" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/">
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .project-github-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            margin-top: 28px;
+            padding: 11px 18px;
+            border: 1px solid currentColor;
+            border-radius: 8px;
+            color: inherit;
+            font: inherit;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .project-github-button svg {
+            width: 20px;
+            height: 20px;
+            flex: 0 0 auto;
+        }
+
+        .project-github-button:hover {
+            background-color: rgb(127 127 127 / 12%);
+            transform: translateY(-2px);
+        }
+
+        .project-github-button:focus-visible {
+            outline: 2px solid currentColor;
+            outline-offset: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a class="lang-switch" href="../" hreflang="en" lang="en">English</a>
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <h1>FastKaraMaker</h1>
+
+            <p>
+                Công cụ đơn giản để canh thời gian lời bài hát và tạo video karaoke.
+            </p>
+
+            <div class="download-container">
+
+                <button
+                    class="download-button"
+                    id="download-button"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="download-menu"
+                >
+                    <span class="download-label">Tải xuống</span>
+
+                    <span class="download-divider"></span>
+
+                    <span class="download-arrow">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6"/>
+                        </svg>
+                    </span>
+                </button>
+
+                <div class="download-menu" id="download-menu" hidden>
+
+                    <p class="download-note">
+                        Lưu ý: “All” nghĩa là tệp tương thích với cả hai kiến trúc x64 và ARM64.
+                    </p>
+
+                    <div class="download-columns">
+
+                    <div class="download-column">
+
+                    <div class="download-section">Linux</div>
+
+                    <div class="download-description">
+                        <strong>AppImage</strong>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="appimage,x86_64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="appimage,aarch64" class="download-item">
+                        ARM64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-separator"></div>
+
+                    <div class="download-description">
+                        <strong>Debian / dựa trên Debian</strong>
+                        <span>CaramOS, Linux Mint, Ubuntu, ...</span>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".deb,amd64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".deb,arm64" class="download-item">
+                        ARM64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-separator"></div>
+
+                    <div class="download-description">
+                        <strong>Fedora / dựa trên Fedora</strong>
+                        <span>Bazzite, Nobara, ...</span>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".rpm" class="download-item">
+                        All
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-separator"></div>
+
+                    <div class="download-description">
+                        <strong>Arch / dựa trên Arch</strong>
+                        <span>CachyOS, EndeavourOS, ...</span>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".pkg.tar.zst" class="download-item">
+                        All
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    </div>
+
+                    <div class="download-column">
+
+                    <div class="download-section">Windows</div>
+
+                    <div class="download-description">
+                        <strong>Trình cài đặt</strong>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="setup,.exe,x64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="setup,.exe,arm64" class="download-item">
+                        ARM64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <div class="download-separator"></div>
+
+                    <div class="download-description">
+                        <strong>Bản portable</strong>
+                    </div>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="portable,.zip,x64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="portable,.zip,arm64" class="download-item">
+                        ARM64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="platform-availability">
+
+                <span>Có trên</span>
+
+                <span class="platform-icon" title="Linux">
+                    <img src="../svg/Tux_Monochrome.svg" alt="Linux">
+                </span>
+
+                <span class="platform-icon" title="Windows">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M1 4.5 10 3.2v8.2H1V4.5Zm10.2-1.5L23 1v10.4H11.2V3Zm0 9.5H23V23l-11.8-1.7v-8.8ZM1 12.5h9v8.3L1 19.5v-7Z"/>
+                    </svg>
+                </span>
+
+
+            </div>
+
+            <p class="latest-version">Phiên bản mới nhất: 0.1.1-beta1</p>
+
+            <a
+                class="project-github-button"
+                href="https://github.com/TranThanhDuy1401/FastKaraMaker"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <svg viewBox="0 0 26 24" aria-hidden="true">
+                    <path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.75 2.28 3.44 1.73.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.27c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
+                </svg>
+                <span>Xem dự án trên GitHub</span>
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="../images/big_banner_1.png"
+                alt="Ảnh chụp màn hình ứng dụng FastKaraMaker"
+                id="hero-screenshot"
+                tabindex="0"
+            >
+        </div>
+
+    </header>
+
+    <main class="features" id="features">
+
+        <h2 class="section-title" data-reveal="down">Tính năng</h2>
+
+        <article class="feature-row" data-reveal="left">
+            <div class="feature-text">
+                <h3>Canh thời gian lời bài hát dễ dàng</h3>
+                <p>
+                    Đặt thời điểm bắt đầu và kết thúc của một từ bằng cách giữ phím ghi (mặc định là <kbd>Space</kbd>).
+                    Giữ càng lâu thì từ càng dài. Nếu từ đó không phải từ cuối của dòng lời, từ vẫn tự kéo dài
+                    dù bạn không giữ phím ghi.
+                </p>
+            </div>
+            <div class="feature-media">
+                <img src="../images/timing_lyrics.png" alt="Canh thời gian lời bài hát bằng cách giữ phím ghi" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-row reverse" data-reveal="right">
+            <div class="feature-text">
+                <h3>Tách âm tiết</h3>
+                <p>
+                    Dùng <code>/</code> trong lời bài hát để tách các âm tiết của một từ.
+                </p>
+                <p class="feature-example">Ví dụ: <code>beau/ti/ful</code></p>
+            </div>
+            <div class="feature-media">
+                <img src="../images/syllable.png" alt="Tách âm tiết bằng dấu gạch chéo" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-row" data-reveal="left">
+            <div class="feature-text">
+                <h3>Nhân vật</h3>
+                <p>
+                    Nhân vật (Character) dùng để tạo màu khác nhau cho các dòng lời (cho bài hát có 2 ca sĩ trở lên).
+                </p>
+            </div>
+            <div class="feature-media">
+                <img src="../images/character.png" alt="Các nhân vật với màu lời khác nhau" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-center" data-reveal="right">
+            <h3>Chỉ báo nhân vật</h3>
+            <p>
+                Hiển thị một chỉ báo để người xem biết dòng lời đó là của ai. Mặc định là hình tròn mang màu của nhân vật;
+                có thể đổi thành ảnh tùy chỉnh.
+            </p>
+            <div class="feature-gallery">
+                <img src="../images/ci_1.png" alt="Ví dụ chỉ báo nhân vật 1" loading="lazy" class="zoomable" tabindex="0">
+                <img src="../images/ci_2.png" alt="Ví dụ chỉ báo nhân vật 2" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-center" data-reveal="left">
+            <h3>Chỉ báo đếm ngược</h3>
+            <p>
+                Hiển thị tín hiệu đếm ngược cho các dòng lời, thường dùng cho dòng đầu tiên hoặc sau đoạn nghỉ.
+                Chỉ báo đếm ngược có ba kiểu: một hàng hình tròn, một hình tròn kèm số đếm ngược, hoặc một hàng ảnh tùy chỉnh.
+            </p>
+            <div class="feature-gallery">
+                <img src="../images/countdown1.png" alt="Chỉ báo đếm ngược dạng hàng hình tròn" loading="lazy" class="zoomable" tabindex="0">
+                <img src="../images/countdown2.png" alt="Chỉ báo đếm ngược dạng số" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-center" data-reveal="right">
+            <h3>Chỉnh thời gian thủ công cho dòng lời</h3>
+            <p>
+                Bạn có thể đổi thời điểm bắt đầu và kết thúc của một từ bằng cách rê chuột vào mép của nó và kéo trong timeline.
+            </p>
+            <div class="feature-gallery single">
+                <img src="../images/retiming.gif" alt="Kéo mép của một từ trong timeline để chỉnh lại thời gian" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-center" data-reveal="left">
+            <h3>Đổi tốc độ</h3>
+            <p>
+                Hữu ích cho các bài hát nhanh. Giảm tốc độ giúp bạn canh thời gian lời tốt hơn.
+            </p>
+            <div class="feature-gallery single">
+                <img src="../images/speed.png" alt="Thay đổi tốc độ phát" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <h2 class="section-title subsection" data-reveal="zoom">Xuất file</h2>
+
+        <div class="feature-pair">
+            <article data-reveal="down">
+                <h3>Xuất video overlay</h3>
+                <p>
+                    Nên dùng khi bạn chỉ cần lớp lời bài hát. Chức năng này chỉ xuất lớp lời dưới dạng video có kênh alpha
+                    hoặc video có màu key. Phù hợp để chuyển sang một chương trình dựng video khác. (ProRes 4444 là lựa chọn tốt nhất)
+                </p>
+            </article>
+            <article data-reveal="down" style="--reveal-delay: 0.15s">
+                <h3>Xuất video</h3>
+                <p>
+                    Nên dùng khi đã nhập video vào dự án. Chức năng này xuất cả video và lớp lời.
+                    Phù hợp để làm file video cuối cùng. (H264 MP4 là lựa chọn tốt nhất)
+                </p>
+            </article>
+        </div>
+
+        <h2 class="section-title subsection" data-reveal="zoom">Tính năng khác</h2>
+
+        <div class="feature-pair feature-trio">
+            <article data-reveal="up">
+                <h3>Nhập video</h3>
+                <p>
+                    Nhập một video để làm nền. Nên dùng cùng chức năng “Xuất video”
+                    (không phải “Xuất video overlay”).
+                </p>
+            </article>
+            <article data-reveal="up" style="--reveal-delay: 0.15s">
+                <h3>Nhập ảnh</h3>
+                <p>
+                    Nhập một ảnh để làm nền.
+                </p>
+            </article>
+            <article data-reveal="up" style="--reveal-delay: 0.3s">
+                <h3>Nhập ảnh logo</h3>
+                <p>
+                    Giống Nhập ảnh, nhưng lớp của nó nằm trên cùng tất cả (video và ảnh nền),
+                    phù hợp để dùng làm logo.
+                </p>
+            </article>
+            <article data-reveal="up">
+                <h3>Thứ tự đọc từ phải sang trái</h3>
+                <p>
+                    Chữ sẽ chạy từ hướng ngược lại (phải sang trái), hữu ích cho một số ngôn ngữ đặc biệt.
+                </p>
+            </article>
+            <article data-reveal="up" style="--reveal-delay: 0.15s">
+                <h3>Xuất .ASS</h3>
+                <p>
+                    Chương trình có thể xuất file .ass với thời gian lời đúng (khoảng 90%).
+                    Đã thử với Aegisub và một số trình phát hỗ trợ đọc file .ass.
+                </p>
+            </article>
+            <article data-reveal="up" style="--reveal-delay: 0.3s">
+                <h3>Xuất .SRT</h3>
+                <p>
+                    Các tính năng cốt lõi của chương trình cũng giúp bạn tạo file phụ đề.
+                    Thường nên dùng với chế độ ghi “theo dòng”
+                    (theo từng từ vẫn được nhưng không cần thiết).
+                </p>
+            </article>
+        </div>
+
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+
+        <button
+            class="lightbox-close"
+            id="lightbox-close"
+            type="button"
+            aria-label="Đóng ảnh"
+        >
+            &times;
+        </button>
+
+        <img
+            src="../images/big_banner_1.png"
+            alt="Ảnh chụp màn hình FastKaraMaker (phóng to)"
+            id="lightbox-image"
+        >
+
+    </div>
+
+    <script>
+
+        // Auto-fill download links from the newest GitHub release (pre-release included)
+
+        const RELEASES_API = "https://api.github.com/repos/TranThanhDuy1401/FastKaraMaker/releases?per_page=1";
+
+        async function loadDownloadLinks() {
+            try {
+                const response = await fetch(RELEASES_API);
+
+                if (!response.ok) {
+                    throw new Error("GitHub API error: " + response.status);
+                }
+
+                const releases = await response.json();
+
+                if (releases.length === 0) {
+                    return;
+                }
+
+                const assets = releases[0].assets;
+
+                document.querySelectorAll("a[data-match]").forEach((link) => {
+                    const keywords = link.dataset.match.split(",");
+
+                    const asset = assets.find((item) => {
+                        const fileName = item.name.toLowerCase();
+                        return keywords.every((word) => fileName.includes(word));
+                    });
+
+                    if (asset) {
+                        link.href = asset.browser_download_url;
+                    }
+                });
+            } catch (error) {
+                console.error("Could not load download links:", error);
+            }
+        }
+
+        loadDownloadLinks();
+
+        // Download Dropdown
+
+        const downloadButton = document.getElementById("download-button");
+        const downloadMenu = document.getElementById("download-menu");
+
+        function toggleDownloadMenu() {
+            const isOpen = !downloadMenu.hidden;
+
+            downloadMenu.hidden = isOpen;
+            downloadButton.setAttribute("aria-expanded", String(!isOpen));
+        }
+
+        function closeDownloadMenu() {
+            downloadMenu.hidden = true;
+            downloadButton.setAttribute("aria-expanded", "false");
+        }
+
+        downloadButton.addEventListener("click", (event) => {
+            event.stopPropagation();
+            toggleDownloadMenu();
+        });
+
+        downloadMenu.addEventListener("click", (event) => {
+            if (event.target.closest("a")) {
+                closeDownloadMenu();
+            }
+        });
+
+        document.addEventListener("click", (event) => {
+            if (!event.target.closest(".download-container")) {
+                closeDownloadMenu();
+            }
+        });
+
+
+        // Image Lightbox
+
+        const heroScreenshot = document.getElementById("hero-screenshot");
+        const lightbox = document.getElementById("lightbox");
+        const lightboxClose = document.getElementById("lightbox-close");
+        const lightboxImage = document.getElementById("lightbox-image");
+
+        function openLightbox(source = heroScreenshot) {
+            lightboxImage.src = source.src;
+            lightboxImage.alt = source.alt;
+            lightbox.hidden = false;
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeLightbox() {
+            lightbox.hidden = true;
+            document.body.style.overflow = "";
+        }
+
+        document.querySelectorAll("#hero-screenshot, .zoomable").forEach((image) => {
+            image.addEventListener("click", () => openLightbox(image));
+
+            image.addEventListener("keydown", (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    openLightbox(image);
+                }
+            });
+        });
+
+        lightboxClose.addEventListener("click", closeLightbox);
+
+        lightbox.addEventListener("click", (event) => {
+            if (event.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+                closeDownloadMenu();
+
+                if (!lightbox.hidden) {
+                    closeLightbox();
+                }
+            }
+        });
+    </script>
+
+    <script>
+
+        // Liquid glass refraction (Chromium only; other browsers keep the blurred glass from the CSS)
+
+        (function () {
+            const isChromium = navigator.userAgentData &&
+                navigator.userAgentData.brands.some((brand) => brand.brand === "Chromium");
+
+            if (!isChromium) {
+                return;
+            }
+
+            const SVG_NS = "http://www.w3.org/2000/svg";
+            const XLINK_NS = "http://www.w3.org/1999/xlink";
+            const MAX_SHIFT = 36; // feDisplacementMap scale: edge pixels move up to half of this
+
+            const svg = document.createElementNS(SVG_NS, "svg");
+            svg.setAttribute("width", "0");
+            svg.setAttribute("height", "0");
+            svg.setAttribute("aria-hidden", "true");
+            svg.style.position = "absolute";
+            document.body.appendChild(svg);
+
+            // Builds a map where each pixel near the edge points toward the inside of the card
+            function buildMap(width, height, radius, bezel) {
+                const quality = Math.min(1, 480 / Math.max(width, height));
+                const w = Math.max(2, Math.round(width * quality));
+                const h = Math.max(2, Math.round(height * quality));
+                const r = radius * quality;
+                const b = bezel * quality;
+
+                const canvas = document.createElement("canvas");
+                canvas.width = w;
+                canvas.height = h;
+
+                const context = canvas.getContext("2d");
+                const image = context.createImageData(w, h);
+                const halfW = w / 2;
+                const halfH = h / 2;
+
+                for (let y = 0; y < h; y++) {
+                    for (let x = 0; x < w; x++) {
+                        const px = x + 0.5 - halfW;
+                        const py = y + 0.5 - halfH;
+
+                        const qx = Math.abs(px) - (halfW - r);
+                        const qy = Math.abs(py) - (halfH - r);
+                        const ox = Math.max(qx, 0);
+                        const oy = Math.max(qy, 0);
+
+                        const sdf = Math.hypot(ox, oy) + Math.min(Math.max(qx, qy), 0) - r;
+                        const depth = -sdf; // distance from the edge, going inward
+
+                        let nx = 0;
+                        let ny = 0;
+
+                        if (ox > 0 && oy > 0) {
+                            const length = Math.hypot(ox, oy);
+                            nx = (ox / length) * Math.sign(px);
+                            ny = (oy / length) * Math.sign(py);
+                        } else if (qx > qy) {
+                            nx = Math.sign(px);
+                        } else {
+                            ny = Math.sign(py);
+                        }
+
+                        const t = Math.min(1, Math.max(0, 1 - depth / b));
+                        const strength = Math.pow(t, 1.6);
+
+                        // sample from further inside: opposite of the outward normal
+                        const dx = -nx * strength;
+                        const dy = -ny * strength;
+
+                        const index = (y * w + x) * 4;
+                        image.data[index] = Math.round(128 + dx * 127);
+                        image.data[index + 1] = Math.round(128 + dy * 127);
+                        image.data[index + 2] = 128;
+                        image.data[index + 3] = 255;
+                    }
+                }
+
+                context.putImageData(image, 0, 0);
+                return canvas.toDataURL("image/png");
+            }
+
+            const cards = document.querySelectorAll(".feature-row, .feature-center, .feature-pair article");
+
+            cards.forEach((card, index) => {
+                const id = "liquid-glass-" + index;
+
+                const filter = document.createElementNS(SVG_NS, "filter");
+                filter.setAttribute("id", id);
+                filter.setAttribute("filterUnits", "userSpaceOnUse");
+                filter.setAttribute("color-interpolation-filters", "sRGB");
+
+                const map = document.createElementNS(SVG_NS, "feImage");
+                map.setAttribute("preserveAspectRatio", "none");
+                map.setAttribute("result", "map");
+
+                const displace = document.createElementNS(SVG_NS, "feDisplacementMap");
+                displace.setAttribute("in", "SourceGraphic");
+                displace.setAttribute("in2", "map");
+                displace.setAttribute("scale", String(MAX_SHIFT));
+                displace.setAttribute("xChannelSelector", "R");
+                displace.setAttribute("yChannelSelector", "G");
+
+                filter.append(map, displace);
+                svg.appendChild(filter);
+
+                let frame = 0;
+
+                function update() {
+                    frame = 0;
+
+                    const width = card.offsetWidth;
+                    const height = card.offsetHeight;
+
+                    if (!width || !height) {
+                        return;
+                    }
+
+                    const radius = parseFloat(getComputedStyle(card).borderTopLeftRadius) || 28;
+                    const bezel = Math.min(30, Math.min(width, height) / 3);
+
+                    filter.setAttribute("x", "0");
+                    filter.setAttribute("y", "0");
+                    filter.setAttribute("width", String(width));
+                    filter.setAttribute("height", String(height));
+
+                    map.setAttribute("x", "0");
+                    map.setAttribute("y", "0");
+                    map.setAttribute("width", String(width));
+                    map.setAttribute("height", String(height));
+                    const dataUrl = buildMap(width, height, radius, bezel);
+                    map.setAttributeNS(XLINK_NS, "xlink:href", dataUrl);
+                    map.setAttribute("href", dataUrl);
+
+                    card.style.setProperty("--lg-filter", "blur(10px) url(#" + id + ") saturate(170%)");
+                    card.classList.add("lg-refract");
+                }
+
+                new ResizeObserver(() => {
+                    if (!frame) {
+                        frame = requestAnimationFrame(update);
+                    }
+                }).observe(card);
+            });
+        })();
+
+    </script>
+
+    <script>
+
+        // Scroll reveal for the Features section
+
+        (function () {
+            const items = document.querySelectorAll("[data-reveal]");
+
+            if (!("IntersectionObserver" in window)) {
+                items.forEach((item) => item.classList.add("is-visible"));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+
+            items.forEach((item) => observer.observe(item));
+        })();
+
+    </script>
+
+</body>
+</html>

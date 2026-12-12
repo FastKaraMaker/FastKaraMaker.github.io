@@ -229,7 +229,7 @@ body {
 
     z-index: 1000;
 
-    width: 320px;
+    width: 600px;
     max-height: min(70vh, 600px);
 
     overflow-y: auto;
@@ -257,6 +257,25 @@ body {
     line-height: 1.5;
 
     margin-bottom: 8px;
+}
+
+.download-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+
+.download-column {
+    min-width: 0;
+    padding: 0 6px;
+}
+
+.download-column + .download-column {
+    border-left: 1px solid var(--divider);
+}
+
+.download-column > .download-section:first-child {
+    margin-top: 4px;
 }
 
 .download-item {
@@ -579,6 +598,18 @@ body {
         width: min(320px, calc(100vw - 210px));
         min-width: 180px;
         max-height: 65vh;
+    }
+
+    .download-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .download-column {
+        padding: 0;
+    }
+
+    .download-column + .download-column {
+        border-left: 0;
     }
 
     .lightbox {
