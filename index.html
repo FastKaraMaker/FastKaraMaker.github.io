@@ -1,10 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script>document.documentElement.classList.add("js");</script>
 
     <title>FastKaraMaker</title>
 
@@ -254,6 +255,119 @@
 
     </header>
 
+    <main class="features" id="features">
+
+        <h2 class="section-title" data-reveal="down">Features</h2>
+
+        <article class="feature-row" data-reveal="left">
+            <div class="feature-text">
+                <h3>Easily Lyrics Timing</h3>
+                <p>
+                    Set the start and end time of a word by holding the record key (default is <kbd>Space</kbd>).
+                    The longer you hold, the longer the word is. When it is not the final word of a lyrics line,
+                    the word still extends even though you don't hold the record key.
+                </p>
+            </div>
+            <div class="feature-media">
+                <img src="images/timing_lyrics.png" alt="Timing lyrics by holding the record key" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-row reverse" data-reveal="right">
+            <div class="feature-text">
+                <h3>Syllable Separation</h3>
+                <p>
+                    Use <code>/</code> in lyrics to separate syllables of a word.
+                </p>
+                <p class="feature-example">Example: <code>beau/ti/ful</code></p>
+            </div>
+            <div class="feature-media">
+                <img src="images/syllable.png" alt="Separating syllables with a slash" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-row" data-reveal="left">
+            <div class="feature-text">
+                <h3>Character</h3>
+                <p>
+                    Character is used to make different colors for lyrics lines (for songs with 2 or more singers).
+                </p>
+            </div>
+            <div class="feature-media">
+                <img src="images/character.png" alt="Characters with different lyrics colors" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-center" data-reveal="right">
+            <h3>Character Indicator</h3>
+            <p>
+                Shows an indicator so people know whose lyrics it is. Default is a circle with the character's color;
+                this can be changed into a custom image.
+            </p>
+            <div class="feature-gallery">
+                <img src="images/ci_1.png" alt="Character indicator example 1" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/ci_2.png" alt="Character indicator example 2" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-center" data-reveal="left">
+            <h3>Countdown Indicator</h3>
+            <p>
+                Shows a countdown signal for lyrics lines, usually used for the first line or after a break.
+                Countdown Indicator has two types: a line of circles, or a circle with countdown numbers.
+            </p>
+            <div class="feature-gallery">
+                <img src="images/countdown1.png" alt="Countdown indicator with a line of circles" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/countdown2.png" alt="Countdown indicator with countdown numbers" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <article class="feature-center" data-reveal="right">
+            <h3>Manually Adjusting Timing For Lyrics Line</h3>
+            <p>
+                You can change the start and end time of a lyrics word by hovering on its edge and dragging it inside the timeline.
+            </p>
+            <div class="feature-gallery single">
+                <img src="images/retiming.gif" alt="Dragging a word edge in the timeline to retime it" loading="lazy" class="zoomable" tabindex="0">
+            </div>
+        </article>
+
+        <div class="feature-pair">
+            <article data-reveal="down">
+                <h3>Speed Change</h3>
+                <p>Useful for fast songs. Decreasing the speed helps you time the lyrics better.</p>
+            </article>
+            <article data-reveal="down" style="--reveal-delay: 0.15s">
+                <h3>Import Video</h3>
+                <p>
+                    Import a video to use as a background. This should be used with the "Export Video" feature
+                    (not "Export Video Overlay").
+                </p>
+            </article>
+        </div>
+
+        <h2 class="section-title subsection" data-reveal="zoom">Additional Features</h2>
+
+        <div class="feature-pair">
+            <article data-reveal="up">
+                <h3>.ASS Export</h3>
+                <p>
+                    The program can export an .ass file with the right timing for lyrics (maybe 90%).
+                    This is tested with Aegisub and some media player programs that support reading .ass files.
+                </p>
+            </article>
+            <article data-reveal="up" style="--reveal-delay: 0.15s">
+                <h3>.SRT Export</h3>
+                <p>
+                    The core features of this program also help you create subtitle files.
+                    Usually, this should be used with the "line by line" record mode
+                    (word by word is still fine, but unnecessary).
+                </p>
+            </article>
+        </div>
+
+    </main>
+
     <div class="lightbox" id="lightbox" hidden>
 
         <button
@@ -354,8 +468,11 @@
         const heroScreenshot = document.getElementById("hero-screenshot");
         const lightbox = document.getElementById("lightbox");
         const lightboxClose = document.getElementById("lightbox-close");
+        const lightboxImage = document.getElementById("lightbox-image");
 
-        function openLightbox() {
+        function openLightbox(source = heroScreenshot) {
+            lightboxImage.src = source.src;
+            lightboxImage.alt = source.alt;
             lightbox.hidden = false;
             document.body.style.overflow = "hidden";
         }
@@ -365,13 +482,15 @@
             document.body.style.overflow = "";
         }
 
-        heroScreenshot.addEventListener("click", openLightbox);
+        document.querySelectorAll("#hero-screenshot, .zoomable").forEach((image) => {
+            image.addEventListener("click", () => openLightbox(image));
 
-        heroScreenshot.addEventListener("keydown", (event) => {
-            if (event.key === "Enter" || event.key === " ") {
-                event.preventDefault();
-                openLightbox();
-            }
+            image.addEventListener("keydown", (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    openLightbox(image);
+                }
+            });
         });
 
         lightboxClose.addEventListener("click", closeLightbox);
@@ -391,6 +510,183 @@
                 }
             }
         });
+    </script>
+
+    <script>
+
+        // Liquid glass refraction (Chromium only; other browsers keep the blurred glass from the CSS)
+
+        (function () {
+            const isChromium = navigator.userAgentData &&
+                navigator.userAgentData.brands.some((brand) => brand.brand === "Chromium");
+
+            if (!isChromium) {
+                return;
+            }
+
+            const SVG_NS = "http://www.w3.org/2000/svg";
+            const XLINK_NS = "http://www.w3.org/1999/xlink";
+            const MAX_SHIFT = 36; // feDisplacementMap scale: edge pixels move up to half of this
+
+            const svg = document.createElementNS(SVG_NS, "svg");
+            svg.setAttribute("width", "0");
+            svg.setAttribute("height", "0");
+            svg.setAttribute("aria-hidden", "true");
+            svg.style.position = "absolute";
+            document.body.appendChild(svg);
+
+            // Builds a map where each pixel near the edge points toward the inside of the card
+            function buildMap(width, height, radius, bezel) {
+                const quality = Math.min(1, 480 / Math.max(width, height));
+                const w = Math.max(2, Math.round(width * quality));
+                const h = Math.max(2, Math.round(height * quality));
+                const r = radius * quality;
+                const b = bezel * quality;
+
+                const canvas = document.createElement("canvas");
+                canvas.width = w;
+                canvas.height = h;
+
+                const context = canvas.getContext("2d");
+                const image = context.createImageData(w, h);
+                const halfW = w / 2;
+                const halfH = h / 2;
+
+                for (let y = 0; y < h; y++) {
+                    for (let x = 0; x < w; x++) {
+                        const px = x + 0.5 - halfW;
+                        const py = y + 0.5 - halfH;
+
+                        const qx = Math.abs(px) - (halfW - r);
+                        const qy = Math.abs(py) - (halfH - r);
+                        const ox = Math.max(qx, 0);
+                        const oy = Math.max(qy, 0);
+
+                        const sdf = Math.hypot(ox, oy) + Math.min(Math.max(qx, qy), 0) - r;
+                        const depth = -sdf; // distance from the edge, going inward
+
+                        let nx = 0;
+                        let ny = 0;
+
+                        if (ox > 0 && oy > 0) {
+                            const length = Math.hypot(ox, oy);
+                            nx = (ox / length) * Math.sign(px);
+                            ny = (oy / length) * Math.sign(py);
+                        } else if (qx > qy) {
+                            nx = Math.sign(px);
+                        } else {
+                            ny = Math.sign(py);
+                        }
+
+                        const t = Math.min(1, Math.max(0, 1 - depth / b));
+                        const strength = Math.pow(t, 1.6);
+
+                        // sample from further inside: opposite of the outward normal
+                        const dx = -nx * strength;
+                        const dy = -ny * strength;
+
+                        const index = (y * w + x) * 4;
+                        image.data[index] = Math.round(128 + dx * 127);
+                        image.data[index + 1] = Math.round(128 + dy * 127);
+                        image.data[index + 2] = 128;
+                        image.data[index + 3] = 255;
+                    }
+                }
+
+                context.putImageData(image, 0, 0);
+                return canvas.toDataURL("image/png");
+            }
+
+            const cards = document.querySelectorAll(".feature-row, .feature-center, .feature-pair article");
+
+            cards.forEach((card, index) => {
+                const id = "liquid-glass-" + index;
+
+                const filter = document.createElementNS(SVG_NS, "filter");
+                filter.setAttribute("id", id);
+                filter.setAttribute("filterUnits", "userSpaceOnUse");
+                filter.setAttribute("color-interpolation-filters", "sRGB");
+
+                const map = document.createElementNS(SVG_NS, "feImage");
+                map.setAttribute("preserveAspectRatio", "none");
+                map.setAttribute("result", "map");
+
+                const displace = document.createElementNS(SVG_NS, "feDisplacementMap");
+                displace.setAttribute("in", "SourceGraphic");
+                displace.setAttribute("in2", "map");
+                displace.setAttribute("scale", String(MAX_SHIFT));
+                displace.setAttribute("xChannelSelector", "R");
+                displace.setAttribute("yChannelSelector", "G");
+
+                filter.append(map, displace);
+                svg.appendChild(filter);
+
+                let frame = 0;
+
+                function update() {
+                    frame = 0;
+
+                    const width = card.offsetWidth;
+                    const height = card.offsetHeight;
+
+                    if (!width || !height) {
+                        return;
+                    }
+
+                    const radius = parseFloat(getComputedStyle(card).borderTopLeftRadius) || 28;
+                    const bezel = Math.min(30, Math.min(width, height) / 3);
+
+                    filter.setAttribute("x", "0");
+                    filter.setAttribute("y", "0");
+                    filter.setAttribute("width", String(width));
+                    filter.setAttribute("height", String(height));
+
+                    map.setAttribute("x", "0");
+                    map.setAttribute("y", "0");
+                    map.setAttribute("width", String(width));
+                    map.setAttribute("height", String(height));
+                    const dataUrl = buildMap(width, height, radius, bezel);
+                    map.setAttributeNS(XLINK_NS, "xlink:href", dataUrl);
+                    map.setAttribute("href", dataUrl);
+
+                    card.style.setProperty("--lg-filter", "blur(10px) url(#" + id + ") saturate(170%)");
+                    card.classList.add("lg-refract");
+                }
+
+                new ResizeObserver(() => {
+                    if (!frame) {
+                        frame = requestAnimationFrame(update);
+                    }
+                }).observe(card);
+            });
+        })();
+
+    </script>
+
+    <script>
+
+        // Scroll reveal for the Features section
+
+        (function () {
+            const items = document.querySelectorAll("[data-reveal]");
+
+            if (!("IntersectionObserver" in window)) {
+                items.forEach((item) => item.classList.add("is-visible"));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+
+            items.forEach((item) => observer.observe(item));
+        })();
+
     </script>
 
 </body>
