@@ -9,7 +9,7 @@
 
     <title>FastKaraMaker</title>
 
-    <meta name="description" content="Công cụ đơn giản để canh thời gian lời bài hát và tạo video karaoke.">
+    <meta name="description" content="Phần mềm nhỏ để tạo lời bài hát chạy theo nhạc và tạo video karaoke.">
 
     <link rel="canonical" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/vi/">
     <link rel="alternate" hreflang="en" href="https://tranthanhduy1401.github.io/FastKaraMaker-Website/">
@@ -55,7 +55,6 @@
 
 <body>
 
-    <a class="lang-switch" href="../" hreflang="en" lang="en">English</a>
 
     <header class="hero">
 
@@ -64,7 +63,7 @@
             <h1>FastKaraMaker</h1>
 
             <p>
-                Công cụ đơn giản để canh thời gian lời bài hát và tạo video karaoke.
+                Phần mềm nhỏ để tạo lời bài hát chạy theo nhạc và tạo video karaoke.
             </p>
 
             <div class="download-container">
@@ -124,7 +123,7 @@
                     <div class="download-separator"></div>
 
                     <div class="download-description">
-                        <strong>Debian / dựa trên Debian</strong>
+                        <strong>Debian / Debian-based</strong>
                         <span>CaramOS, Linux Mint, Ubuntu, ...</span>
                     </div>
 
@@ -149,7 +148,7 @@
                     <div class="download-separator"></div>
 
                     <div class="download-description">
-                        <strong>Fedora / dựa trên Fedora</strong>
+                        <strong>Fedora / Fedora-based</strong>
                         <span>Bazzite, Nobara, ...</span>
                     </div>
 
@@ -165,7 +164,7 @@
                     <div class="download-separator"></div>
 
                     <div class="download-description">
-                        <strong>Arch / dựa trên Arch</strong>
+                        <strong>Arch / Arch-based</strong>
                         <span>CachyOS, EndeavourOS, ...</span>
                     </div>
 
@@ -269,6 +268,11 @@
                 <span>Xem dự án trên GitHub</span>
             </a>
 
+            <nav class="lang-toggle" aria-label="Language">
+                <a class="lang-option" href="../" hreflang="en" lang="en">EN</a>
+                <span class="lang-option is-active" aria-current="true">VI</span>
+            </nav>
+
         </div>
 
         <div class="hero-image">
@@ -317,7 +321,7 @@
             <div class="feature-text">
                 <h3>Nhân vật</h3>
                 <p>
-                    Nhân vật (Character) dùng để tạo màu khác nhau cho các dòng lời (cho bài hát có 2 ca sĩ trở lên).
+                    Nhân vật (Character) dùng để tạo màu khác nhau cho các dòng lời (cho bài hát có 2 người hát trở lên).
                 </p>
             </div>
             <div class="feature-media">
@@ -341,11 +345,13 @@
             <h3>Chỉ báo đếm ngược</h3>
             <p>
                 Hiển thị tín hiệu đếm ngược cho các dòng lời, thường dùng cho dòng đầu tiên hoặc sau đoạn nghỉ.
-                Chỉ báo đếm ngược có ba kiểu: một hàng hình tròn, một hình tròn kèm số đếm ngược, hoặc một hàng ảnh tùy chỉnh.
+                Chỉ báo đếm ngược có bốn kiểu: một hàng hình tròn, một hình tròn kèm số đếm ngược, một hàng hình tròn kèm số đếm ngược hoặc một hàng ảnh tùy chỉnh (chỉ một ảnh).
             </p>
             <div class="feature-gallery">
                 <img src="../images/countdown1.png" alt="Chỉ báo đếm ngược dạng hàng hình tròn" loading="lazy" class="zoomable" tabindex="0">
                 <img src="../images/countdown2.png" alt="Chỉ báo đếm ngược dạng số" loading="lazy" class="zoomable" tabindex="0">
+                <img src="../images/countdown3.png" alt="Chỉ báo đếm ngược dạng hàng hình tròn kèm số" loading="lazy" class="zoomable" tabindex="0">
+                <img src="../images/countdown4.png" alt="Chỉ báo đếm ngược dạng ảnh tùy chỉnh" loading="lazy" class="zoomable" tabindex="0">
             </div>
         </article>
 
@@ -376,13 +382,13 @@
                 <h3>Xuất video overlay</h3>
                 <p>
                     Nên dùng khi bạn chỉ cần lớp lời bài hát. Chức năng này chỉ xuất lớp lời dưới dạng video có kênh alpha
-                    hoặc video có màu key. Phù hợp để chuyển sang một chương trình dựng video khác. (ProRes 4444 là lựa chọn tốt nhất)
+                    hoặc video có màu nền (xanh lá hoặc tuỳ bạn chọn). Phù hợp để chuyển sang một chương trình dựng video khác. (ProRes 4444 là lựa chọn tốt nhất)
                 </p>
             </article>
             <article data-reveal="down" style="--reveal-delay: 0.15s">
                 <h3>Xuất video</h3>
                 <p>
-                    Nên dùng khi đã nhập video vào dự án. Chức năng này xuất cả video và lớp lời.
+                    Nên dùng muốn tạo video đầu ra (không phải video trung gian đem qua phần mềm khác). Chức năng này xuất cả video và lớp lời.
                     Phù hợp để làm file video cuối cùng. (H264 MP4 là lựa chọn tốt nhất)
                 </p>
             </article>
@@ -407,25 +413,25 @@
             <article data-reveal="up" style="--reveal-delay: 0.3s">
                 <h3>Nhập ảnh logo</h3>
                 <p>
-                    Giống Nhập ảnh, nhưng lớp của nó nằm trên cùng tất cả (video và ảnh nền),
+                    Giống Nhập ảnh, nhưng nó nằm trên cùng tất cả video và ảnh nền,
                     phù hợp để dùng làm logo.
                 </p>
             </article>
             <article data-reveal="up">
-                <h3>Thứ tự đọc từ phải sang trái</h3>
+                <h3>Chế độ thứ tự đọc từ phải sang trái</h3>
                 <p>
-                    Chữ sẽ chạy từ hướng ngược lại (phải sang trái), hữu ích cho một số ngôn ngữ đặc biệt.
+                    Khi bật, chữ sẽ chạy từ hướng ngược lại (phải sang trái), hữu ích cho một số ngôn ngữ đặc biệt.
                 </p>
             </article>
             <article data-reveal="up" style="--reveal-delay: 0.15s">
-                <h3>Xuất .ASS</h3>
+                <h3>Xuất file .ASS</h3>
                 <p>
                     Chương trình có thể xuất file .ass với thời gian lời đúng (khoảng 90%).
                     Đã thử với Aegisub và một số trình phát hỗ trợ đọc file .ass.
                 </p>
             </article>
             <article data-reveal="up" style="--reveal-delay: 0.3s">
-                <h3>Xuất .SRT</h3>
+                <h3>Xuất file .SRT</h3>
                 <p>
                     Các tính năng cốt lõi của chương trình cũng giúp bạn tạo file phụ đề.
                     Thường nên dùng với chế độ ghi “theo dòng”
