@@ -220,6 +220,59 @@ body {
     transform: rotate(180deg);
 }
 
+/* CaramOS Download Button */
+
+.caramos-download {
+    margin-top: 14px;
+}
+
+.caramos-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 13px 22px;
+
+    background-color: #facc15;
+    color: #111111;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: background-color 0.2s;
+}
+
+.caramos-button svg {
+    width: 17px;
+    height: 17px;
+    flex: 0 0 auto;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.caramos-button:hover {
+    background-color: #fde047;
+}
+
+.caramos-button:focus-visible {
+    outline: 3px solid rgba(250, 204, 21, 0.4);
+    outline-offset: 3px;
+}
+
+.hero-content .caramos-note {
+    max-width: 340px;
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
 /* Download Dropdown */
 
 .download-menu {
@@ -437,8 +490,8 @@ body {
 /* Hero Screenshot */
 
 .hero-image {
-    flex: 1;
-    max-width: 640px;
+    flex: 1.3;
+    max-width: 900px;
 
     animation: heroFromRight 0.5s ease-in-out 0.15s backwards;
 }
