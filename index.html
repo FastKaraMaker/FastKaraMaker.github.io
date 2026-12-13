@@ -271,12 +271,18 @@
                     </svg>
                 </a>
 
+                <p class="caramos-hint">
+                    This button downloads a .deb file. Double-click the file to open it, then click Install Package to install.
+                </p>
+
+                <hr class="caramos-divider">
+
                 <p class="caramos-or">
                     Or open a terminal and run the command below
                 </p>
 
                 <div class="caramos-command">
-                    <code id="caramos-command">curl -fsSL https://raw.githubusercontent.com/TranThanhDuy1401/FastKaraMaker/main/install-caramos.sh | bash</code>
+                    <code id="caramos-command">curl -fsSL https://raw.githubusercontent.com/<wbr>TranThanhDuy1401/<wbr>FastKaraMaker/<wbr>main/<wbr>install-caramos.sh | bash</code>
 
                     <button class="caramos-copy" id="caramos-copy" type="button" aria-label="Copy command" title="Copy command">
                         <svg class="icon-copy" viewBox="0 0 24 24" aria-hidden="true">
@@ -624,6 +630,19 @@
                 console.error("Could not copy command:", error);
             }
         });
+
+        // Spotlight that follows the cursor inside the feature cards
+
+        document
+            .querySelectorAll(".feature-row, .feature-center, .feature-pair article")
+            .forEach((card) => {
+                card.addEventListener("pointermove", (event) => {
+                    const rect = card.getBoundingClientRect();
+
+                    card.style.setProperty("--mx", (event.clientX - rect.left) + "px");
+                    card.style.setProperty("--my", (event.clientY - rect.top) + "px");
+                });
+            });
 
         // Download Dropdown
 

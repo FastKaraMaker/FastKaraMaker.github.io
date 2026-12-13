@@ -288,11 +288,31 @@ body {
 
 /* CaramOS Install Command */
 
+.hero-content .caramos-hint {
+    margin: 12px 0 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.caramos-divider {
+    height: 0;
+    margin: 16px 0 0;
+
+    border: none;
+    border-top: 1px solid rgba(250, 204, 21, 0.5);
+}
+
 .hero-content .caramos-or {
     margin: 14px 0 8px;
-    font-size: 18px;
+    font-size: 20px;
     line-height: 1.5;
-    color: black;
+    color: #000000;
+}
+
+@media (prefers-color-scheme: dark) {
+    .hero-content .caramos-or {
+        color: #ffffff;
+    }
 }
 
 .caramos-command {
@@ -312,8 +332,11 @@ body {
     flex: 1;
     min-width: 0;
 
-    overflow-x: auto;
-    white-space: nowrap;
+    padding: 4px 0;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
 
     font-family: ui-monospace, "JetBrains Mono", Consolas, monospace;
     font-size: 13px;
@@ -896,6 +919,48 @@ body {
         radial-gradient(300px circle at 100% 100%, var(--glass-hl-2), transparent 60%);
 
     pointer-events: none;
+}
+
+/* cursor spotlight (position is set by script through --mx / --my) */
+
+.feature-row,
+.feature-center,
+.feature-pair article {
+    --spotlight: rgba(255, 255, 255, 0.85);
+}
+
+@media (prefers-color-scheme: dark) {
+    .feature-row,
+    .feature-center,
+    .feature-pair article {
+        --spotlight: rgba(138, 180, 255, 0.22);
+    }
+}
+
+.feature-row::after,
+.feature-center::after,
+.feature-pair article::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: radial-gradient(
+        240px circle at var(--mx, 50%) var(--my, 50%),
+        var(--spotlight),
+        transparent 70%
+    );
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+
+    pointer-events: none;
+}
+
+.feature-row:hover::after,
+.feature-center:hover::after,
+.feature-pair article:hover::after {
+    opacity: 1;
 }
 
 .feature-row:hover,
