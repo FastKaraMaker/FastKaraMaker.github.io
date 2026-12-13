@@ -290,8 +290,9 @@ body {
 
 .hero-content .caramos-or {
     margin: 14px 0 8px;
-    font-size: 13px;
+    font-size: 18px;
     line-height: 1.5;
+    color: black;
 }
 
 .caramos-command {
