@@ -633,16 +633,19 @@
 
         // Spotlight that follows the cursor inside the feature cards
 
-        document
-            .querySelectorAll(".feature-row, .feature-center, .feature-pair article")
-            .forEach((card) => {
-                card.addEventListener("pointermove", (event) => {
-                    const rect = card.getBoundingClientRect();
+        // Touch screens have no cursor, so only run this with a mouse
+        if (window.matchMedia("(hover: hover)").matches) {
+            document
+                .querySelectorAll(".feature-row, .feature-center, .feature-pair article")
+                .forEach((card) => {
+                    card.addEventListener("pointermove", (event) => {
+                        const rect = card.getBoundingClientRect();
 
-                    card.style.setProperty("--mx", (event.clientX - rect.left) + "px");
-                    card.style.setProperty("--my", (event.clientY - rect.top) + "px");
+                        card.style.setProperty("--mx", (event.clientX - rect.left) + "px");
+                        card.style.setProperty("--my", (event.clientY - rect.top) + "px");
+                    });
                 });
-            });
+        }
 
         // Download Dropdown
 
@@ -736,7 +739,10 @@
             const isChromium = navigator.userAgentData &&
                 navigator.userAgentData.brands.some((brand) => brand.brand === "Chromium");
 
-            if (!isChromium) {
+            // Phones and tablets have no real mouse: skip this heavy effect there
+            const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+            if (!isChromium || !canHover) {
                 return;
             }
 

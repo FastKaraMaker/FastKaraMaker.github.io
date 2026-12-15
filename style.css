@@ -1329,3 +1329,28 @@ a.lang-option:hover {
     stroke-linecap: round;
     stroke-linejoin: round;
 }
+
+
+/* Performance: lighter page on phones and tablets */
+
+@media (hover: none), (max-width: 768px) {
+    /* stop the endless neon animation (it repaints a big glow every frame) */
+    .hero-image img {
+        animation: none;
+    }
+
+    /* replace the blurred glass with a solid background */
+    .feature-row,
+    .feature-center,
+    .feature-pair article,
+    .lang-toggle {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+        background: var(--glass-fallback);
+    }
+}
+
+/* once a block has appeared, release its GPU layer */
+.js [data-reveal].is-visible {
+    will-change: auto;
+}
