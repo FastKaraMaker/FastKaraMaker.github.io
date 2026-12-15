@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -7,16 +7,16 @@
 
     <script>document.documentElement.classList.add("js");</script>
 
-    <title>FastKaraMaker - Phần mềm làm karaoke cho Linux và Windows</title>
+    <title>FastKaraMaker - Karaoke Maker for Linux and Windows</title>
 
-    <meta name="description" content="FastKaraMaker là phần mềm làm karaoke cho Linux và Windows. Chạy chữ theo từng từ, xuất video karaoke và phụ đề .ass, .srt.">
+    <meta name="description" content="FastKaraMaker is a karaoke maker for Linux and Windows. Time lyrics word by word and export karaoke videos, .ass and .srt subtitles.">
 
-    <link rel="canonical" href="https://fastkaramaker.github.io/vi/">
+    <link rel="canonical" href="https://fastkaramaker.github.io/">
     <link rel="alternate" hreflang="en" href="https://fastkaramaker.github.io/">
     <link rel="alternate" hreflang="vi" href="https://fastkaramaker.github.io/vi/">
     <link rel="alternate" hreflang="x-default" href="https://fastkaramaker.github.io/">
 
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
 
     <style>
         .project-github-button {
@@ -63,7 +63,7 @@
             <h1>FastKaraMaker</h1>
 
             <p>
-                Phần mềm làm karaoke nhỏ gọn cho Linux và Windows. Chạy lời bài hát theo nhạc và tạo video karaoke.
+                A simple karaoke maker for Linux and Windows. Time your lyrics and create karaoke videos.
             </p>
 
             <div class="download-container">
@@ -75,7 +75,7 @@
                     aria-expanded="false"
                     aria-controls="download-menu"
                 >
-                    <span class="download-label">Tải xuống</span>
+                    <span class="download-label">Downloads</span>
 
                     <span class="download-divider"></span>
 
@@ -89,7 +89,7 @@
                 <div class="download-menu" id="download-menu" hidden>
 
                     <p class="download-note">
-                        Lưu ý: “All” nghĩa là tệp tương thích với cả hai kiến trúc x64 và ARM64.
+                        Note: “All” means the file is compatible with both x64 and ARM64 architectures.
                     </p>
 
                     <div class="download-columns">
@@ -208,7 +208,7 @@
                     <div class="download-separator"></div>
 
                     <div class="download-description">
-                        <strong>Bản portable</strong>
+                        <strong>Portable</strong>
                     </div>
 
                     <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match="portable,.zip,x64" class="download-item">
@@ -239,10 +239,10 @@
 
             <div class="platform-availability">
 
-                <span>Có trên</span>
+                <span>Available for</span>
 
                 <span class="platform-icon" title="Linux">
-                    <img src="../svg/Tux_Monochrome.svg" alt="Linux">
+                    <img src="svg/Tux_Monochrome.svg" alt="Linux">
                 </span>
 
                 <span class="platform-icon" title="Windows">
@@ -254,7 +254,7 @@
 
             </div>
 
-            <p class="latest-version">Phiên bản mới nhất: 0.1.1-beta1</p>
+            <p class="latest-version">Latest version: 0.1.1-beta1</p>
 
             <div class="caramos-download">
 
@@ -263,7 +263,7 @@
                     href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases/download/v0.1.1-beta1/FastKaraMaker-0.1.1-beta1-amd64.deb"
                     data-match=".deb,amd64"
                 >
-                    Bạn đang dùng CaramOS? Click tại đây để tải
+                    Using CaramOS? Download here
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                         <path d="m7 10 5 5 5-5"/>
@@ -272,19 +272,19 @@
                 </a>
 
                 <p class="caramos-hint">
-                    Nút này sẽ tải file có đuôi .deb, bạn click đúp trực tiếp vào file mở lên, ấn Install Package / Cài đặt gói là cài được.
+                    This button downloads a .deb file. Double-click the file to open it, then click Install Package to install.
                 </p>
 
                 <hr class="caramos-divider">
 
                 <p class="caramos-or">
-                    Hoặc mở terminal và chạy lệnh bên dưới
+                    Or open a terminal and run the command below
                 </p>
 
                 <div class="caramos-command">
                     <code id="caramos-command">curl -fsSL https://raw.githubusercontent.com/<wbr>TranThanhDuy1401/<wbr>FastKaraMaker/<wbr>main/<wbr>install-caramos.sh | bash</code>
 
-                    <button class="caramos-copy" id="caramos-copy" type="button" aria-label="Sao chép lệnh" title="Sao chép lệnh">
+                    <button class="caramos-copy" id="caramos-copy" type="button" aria-label="Copy command" title="Copy command">
                         <svg class="icon-copy" viewBox="0 0 24 24" aria-hidden="true">
                             <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
                             <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
@@ -296,7 +296,7 @@
                 </div>
 
                 <p class="caramos-note">
-                    CaramOS thuộc dòng họ Debian, nên sẽ sử dụng file .deb để cài đặt. Hai cách này tương đương với nút tải file Debian / Debian-based phía trên. <br> Cả hai cách đều mặc định dùng file kiến trúc x64 (vì hiện tại x64 là phổ biến nhất, cho hầu hết các máy hiện nay).
+                    CaramOS is Debian-based, so it uses .deb files. These two methods are the same as the Debian / Debian-based download button above.
                 </p>
 
             </div>
@@ -310,20 +310,20 @@
                 <svg viewBox="0 0 26 24" aria-hidden="true">
                     <path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.75 2.28 3.44 1.73.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.27c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
                 </svg>
-                <span>Xem dự án trên GitHub</span>
+                <span>See project on Github</span>
             </a>
 
             <nav class="lang-toggle" aria-label="Language">
-                <a class="lang-option" href="../" hreflang="en" lang="en">EN</a>
-                <span class="lang-option is-active" aria-current="true">VI</span>
+                <span class="lang-option is-active" aria-current="true">EN</span>
+                <a class="lang-option" href="vi/" hreflang="vi" lang="vi">VI</a>
             </nav>
 
         </div>
 
         <div class="hero-image">
             <img
-                src="../images/big_banner_1.png"
-                alt="Ảnh chụp màn hình ứng dụng FastKaraMaker"
+                src="images/big_banner_1.png"
+                alt="FastKaraMaker application screenshot"
                 id="hero-screenshot"
                 tabindex="0"
             >
@@ -334,94 +334,94 @@
     <!-- Feature icons: Lucide (https://lucide.dev), ISC License, Copyright (c) Lucide Icons and Contributors -->
     <main class="features" id="features">
 
-        <h2 class="section-title" data-reveal="down">Tính năng</h2>
+        <h2 class="section-title" data-reveal="down">Features</h2>
 
         <article class="feature-row" data-reveal="left">
             <div class="feature-text">
-                <h3>Canh thời gian lời bài hát dễ dàng</h3>
+                <h3>Easily Lyrics Timing</h3>
                 <p>
-                    Đặt thời điểm bắt đầu và kết thúc của một từ bằng cách giữ phím ghi (mặc định là <kbd>Space</kbd>).
-                    Giữ càng lâu thì từ càng kéo dài. Nếu từ đó không phải từ cuối của dòng lời, từ vẫn tự kéo dài
-                    dù bạn không giữ phím ghi.
+                    Set the start and end time of a word by holding the record key (default is <kbd>Space</kbd>).
+                    The longer you hold, the longer the word is. When it is not the final word of a lyrics line,
+                    the word still extends even though you don't hold the record key.
                 </p>
             </div>
             <div class="feature-media">
-                <img src="../images/timing_lyrics.png" alt="Canh thời gian lời bài hát bằng cách giữ phím ghi" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/timing_lyrics.png" alt="Timing lyrics by holding the record key" loading="lazy" class="zoomable" tabindex="0">
             </div>
         </article>
 
         <article class="feature-row reverse" data-reveal="right">
             <div class="feature-text">
-                <h3>Tách âm tiết</h3>
+                <h3>Syllables Separation</h3>
                 <p>
-                    Dùng <code>/</code> trong lời bài hát để tách các âm tiết của một từ.
+                    Use <code>/</code> in lyrics to separate syllables of a word.
                 </p>
-                <p class="feature-example">Ví dụ: <code>beau/ti/ful</code></p>
+                <p class="feature-example">Example: <code>beau/ti/ful</code></p>
             </div>
             <div class="feature-media">
-                <img src="../images/syllable.png" alt="Tách âm tiết bằng dấu gạch chéo" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/syllable.png" alt="Separating syllables with a slash" loading="lazy" class="zoomable" tabindex="0">
             </div>
         </article>
 
         <article class="feature-row" data-reveal="left">
             <div class="feature-text">
-                <h3>Nhân vật</h3>
+                <h3>Character</h3>
                 <p>
-                    Nhân vật (Character) dùng để tạo màu khác nhau cho các dòng lời (cho bài hát có 2 người hát trở lên).
+                    Character is used to make different colors for lyrics lines (for songs with 2 or more singers).
                 </p>
             </div>
             <div class="feature-media">
-                <img src="../images/character.png" alt="Các nhân vật với màu lời khác nhau" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/character.png" alt="Characters with different lyrics colors" loading="lazy" class="zoomable" tabindex="0">
             </div>
         </article>
 
         <article class="feature-center" data-reveal="right">
-            <h3>Chỉ báo nhân vật</h3>
+            <h3>Character Indicator</h3>
             <p>
-                Hiển thị một chỉ báo để người xem biết dòng lời đó là của ai. Mặc định là hình tròn mang màu của nhân vật;
-                có thể đổi thành ảnh tùy chỉnh.
+                Shows an indicator so people know whose lyrics it is. Default is a circle with the character's color;
+                this can be changed into a custom image.
             </p>
             <div class="feature-gallery">
-                <img src="../images/ci_1.png" alt="Ví dụ chỉ báo nhân vật 1" loading="lazy" class="zoomable" tabindex="0">
-                <img src="../images/ci_2.png" alt="Ví dụ chỉ báo nhân vật 2" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/ci_1.png" alt="Character indicator example 1" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/ci_2.png" alt="Character indicator example 2" loading="lazy" class="zoomable" tabindex="0">
             </div>
         </article>
 
         <article class="feature-center" data-reveal="left">
-            <h3>Chỉ báo đếm ngược</h3>
+            <h3>Countdown Indicator</h3>
             <p>
-                Hiển thị tín hiệu đếm ngược cho các dòng lời, thường dùng cho dòng đầu tiên hoặc sau đoạn nghỉ.
-                Chỉ báo đếm ngược có bốn kiểu: một hàng hình tròn, một hình tròn kèm số đếm ngược, một hàng hình tròn kèm số đếm ngược hoặc một hàng ảnh tùy chỉnh (chỉ một ảnh).
+                Shows a countdown signal for lyrics lines, usually be used for the first line or after a break.
+                Countdown Indicator has four types: a line of circles, a circle with countdown numbers, a line of circles with countdown numbers or a line of a custom image (one image only).
             </p>
             <div class="feature-gallery">
-                <img src="../images/countdown1.png" alt="Chỉ báo đếm ngược dạng hàng hình tròn" loading="lazy" class="zoomable" tabindex="0">
-                <img src="../images/countdown2.png" alt="Chỉ báo đếm ngược dạng số" loading="lazy" class="zoomable" tabindex="0">
-                <img src="../images/countdown3.png" alt="Chỉ báo đếm ngược dạng hàng hình tròn kèm số" loading="lazy" class="zoomable" tabindex="0">
-                <img src="../images/countdown4.png" alt="Chỉ báo đếm ngược dạng ảnh tùy chỉnh" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/countdown1.png" alt="Countdown indicator with a line of circles" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/countdown2.png" alt="Countdown indicator with countdown numbers" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/countdown3.png" alt="Countdown indicator with a line of circles and countdown numbers" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/countdown4.png" alt="Countdown indicator with a custom image" loading="lazy" class="zoomable" tabindex="0">
             </div>
         </article>
 
         <article class="feature-center" data-reveal="right">
-            <h3>Chỉnh thời gian thủ công cho dòng lời</h3>
+            <h3>Manually Adjusting Timing For Lyrics Line</h3>
             <p>
-                Bạn có thể đổi thời điểm bắt đầu và kết thúc của một từ bằng cách rê chuột vào mép của nó và kéo trong timeline.
+                You can change the start and end time of a lyrics word by hovering on its edge and dragging it inside the timeline.
             </p>
             <div class="feature-gallery single">
-                <img src="../images/retiming.gif" alt="Kéo mép của một từ trong timeline để chỉnh lại thời gian" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/retiming.gif" alt="Dragging a word edge in the timeline to retime it" loading="lazy" class="zoomable" tabindex="0">
             </div>
         </article>
 
         <article class="feature-center" data-reveal="left">
-            <h3>Đổi tốc độ</h3>
+            <h3>Speed Change</h3>
             <p>
-                Hữu ích cho các bài hát nhanh. Giảm tốc độ giúp bạn canh lời tốt hơn.
+                Useful for fast songs. Decreasing the speed helps you time the lyrics better.
             </p>
             <div class="feature-gallery single">
-                <img src="../images/speed.png" alt="Thay đổi tốc độ phát" loading="lazy" class="zoomable" tabindex="0">
+                <img src="images/speed.png" alt="Changing the playback speed" loading="lazy" class="zoomable" tabindex="0">
             </div>
         </article>
 
-        <h2 class="section-title subsection" data-reveal="zoom">Xuất file</h2>
+        <h2 class="section-title subsection" data-reveal="zoom">Export</h2>
 
         <div class="feature-pair">
             <article data-reveal="down">
@@ -432,10 +432,11 @@
                         <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
                     </svg>
                 </span>
-                <h3>Xuất video overlay</h3>
+                <h3>Export Video Overlay</h3>
                 <p>
-                    Nên dùng khi bạn chỉ cần lớp lời bài hát. Chức năng này chỉ xuất lớp lời dưới dạng video có kênh alpha
-                    hoặc video có màu nền (xanh lá hoặc tuỳ bạn chọn). Phù hợp để chuyển sang một phần mềm dựng video khác. (ProRes 4444 là lựa chọn tốt nhất)
+                    It should be used when you only want the lyrics overlay. This exports only the lyrics overlay
+                    as a video with alpha or a video with a key color. Suitable for moving the video to another
+                    video editing program. (ProRes 4444 is the best choice)
                 </p>
             </article>
             <article data-reveal="down" style="--reveal-delay: 0.15s">
@@ -451,15 +452,15 @@
                         <path d="M17 16.5h4" />
                     </svg>
                 </span>
-                <h3>Xuất video</h3>
+                <h3>Export Video</h3>
                 <p>
-                    Nên dùng khi muốn tạo video đầu ra (không phải video trung gian đem qua phần mềm khác). Chức năng này xuất cả video và lớp lời.
-                    Phù hợp để làm file video cuối cùng. (H264 MP4 là lựa chọn tốt nhất)
+                    It should be used when there is a video imported inside the project. This exports both the video
+                    and the lyrics overlay. Suitable for making the final video file. (H264 MP4 is the best choice)
                 </p>
             </article>
         </div>
 
-        <h2 class="section-title subsection" data-reveal="zoom">Tính năng phụ</h2>
+        <h2 class="section-title subsection" data-reveal="zoom">Additional Features</h2>
 
         <div class="feature-pair feature-trio">
             <article data-reveal="up">
@@ -469,10 +470,10 @@
                         <rect x="2" y="6" width="14" height="12" rx="2" />
                     </svg>
                 </span>
-                <h3>Nhập video</h3>
+                <h3>Import Video</h3>
                 <p>
-                    Nhập một video để làm nền. Nên dùng cùng chức năng “Xuất video”
-                    (không phải “Xuất video overlay”).
+                    Import a video to use as a background. This should be used with the "Export Video" feature
+                    (not "Export Video Overlay").
                 </p>
             </article>
             <article data-reveal="up" style="--reveal-delay: 0.15s">
@@ -483,9 +484,9 @@
                         <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
                     </svg>
                 </span>
-                <h3>Nhập ảnh</h3>
+                <h3>Import Image</h3>
                 <p>
-                    Nhập một ảnh để làm nền.
+                    Import an image to use as a background.
                 </p>
             </article>
             <article data-reveal="up" style="--reveal-delay: 0.3s">
@@ -496,10 +497,10 @@
                         <path d="M14 20a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2" />
                     </svg>
                 </span>
-                <h3>Nhập ảnh logo</h3>
+                <h3>Import Logo Image</h3>
                 <p>
-                    Giống Nhập ảnh, nhưng nó nằm trên cùng tất cả video và ảnh nền,
-                    phù hợp để dùng làm logo.
+                    Same as Import Image, but its layer is on top of everything else (video and image),
+                    suitable for using as a logo.
                 </p>
             </article>
             <article data-reveal="up">
@@ -512,9 +513,9 @@
                         <path d="m6 22-4-4" />
                     </svg>
                 </span>
-                <h3>Chế độ thứ tự đọc từ phải sang trái</h3>
+                <h3>Right To Left Reading Order</h3>
                 <p>
-                    Khi bật, chữ sẽ chạy từ hướng ngược lại (phải sang trái), hữu ích cho một số ngôn ngữ đặc biệt.
+                    The text will swipe from the opposite direction (right to left), useful for some special languages.
                 </p>
             </article>
             <article data-reveal="up" style="--reveal-delay: 0.15s">
@@ -524,10 +525,10 @@
                         <path d="M7 15h4m4 0h2M7 11h2m4 0h4" />
                     </svg>
                 </span>
-                <h3>Xuất file .ASS</h3>
+                <h3>.ASS Export</h3>
                 <p>
-                    Phần mềm có thể xuất file .ass với thời gian lời đúng (khoảng 90%).
-                    Đã thử với Aegisub và một số trình phát hỗ trợ đọc file .ass.
+                    The program can export an .ass file with the right timing for lyrics (maybe 90%).
+                    This is tested with Aegisub and some media player programs that support reading .ass files.
                 </p>
             </article>
             <article data-reveal="up" style="--reveal-delay: 0.3s">
@@ -540,11 +541,11 @@
                         <path d="M16 17H8" />
                     </svg>
                 </span>
-                <h3>Xuất file .SRT</h3>
+                <h3>.SRT Export</h3>
                 <p>
-                    Các tính năng cốt lõi của phần mềm cũng giúp bạn tạo file phụ đề.
-                    Thường nên dùng với chế độ ghi “theo dòng”
-                    (theo từng từ vẫn được nhưng không cần thiết).
+                    The core features of this program also help you create subtitle files.
+                    Usually, this should be used with the "line by line" record mode
+                    (word by word is still fine, but unnecessary).
                 </p>
             </article>
         </div>
@@ -557,14 +558,14 @@
             class="lightbox-close"
             id="lightbox-close"
             type="button"
-            aria-label="Đóng ảnh"
+            aria-label="Close image"
         >
             &times;
         </button>
 
         <img
-            src="../images/big_banner_1.png"
-            alt="Ảnh chụp màn hình FastKaraMaker (phóng to)"
+            src="images/big_banner_1.png"
+            alt="FastKaraMaker screenshot enlarged"
             id="lightbox-image"
         >
 
