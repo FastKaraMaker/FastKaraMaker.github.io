@@ -88,9 +88,6 @@
 
                 <div class="download-menu" id="download-menu" hidden>
 
-                    <p class="download-note">
-                        Note: “All” means the file is compatible with both x64 and ARM64 architectures.
-                    </p>
 
                     <div class="download-columns">
 
@@ -152,8 +149,17 @@
                         <span>Bazzite, Nobara, ...</span>
                     </div>
 
-                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".rpm" class="download-item">
-                        All
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".rpm,x86_64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".rpm,aarch64" class="download-item">
+                        ARM64
                         <svg viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                             <path d="m7 10 5 5 5-5"/>
@@ -168,8 +174,17 @@
                         <span>CachyOS, EndeavourOS, ...</span>
                     </div>
 
-                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".pkg.tar.zst" class="download-item">
-                        All
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".pkg.tar.zst,x86_64" class="download-item">
+                        x64
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <path d="m7 10 5 5 5-5"/>
+                            <path d="M12 15V3"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases" data-match=".pkg.tar.xz,aarch64" class="download-item">
+                        ARM64
                         <svg viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                             <path d="m7 10 5 5 5-5"/>
@@ -254,13 +269,13 @@
 
             </div>
 
-            <p class="latest-version">Latest version: 0.1.1-beta1</p>
+            <p class="latest-version">Latest version: 0.2.0-beta</p>
 
             <div class="caramos-download">
 
                 <a
                     class="caramos-button"
-                    href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases/download/v0.1.1-beta1/FastKaraMaker-0.1.1-beta1-amd64.deb"
+                    href="https://github.com/TranThanhDuy1401/FastKaraMaker/releases"
                     data-match=".deb,amd64"
                 >
                     Using CaramOS? Download here
@@ -357,6 +372,9 @@
                     Use <code>/</code> in lyrics to separate syllables of a word.
                 </p>
                 <p class="feature-example">Example: <code>beau/ti/ful</code></p>
+                <p>
+                    The word stays joined together, but recording needs exactly as many key presses as the number of parts the word is split into. The karaoke wipe effect follows the same split.
+                </p>
             </div>
             <div class="feature-media">
                 <img src="images/syllable.png" alt="Separating syllables with a slash" loading="lazy" class="zoomable" tabindex="0">
@@ -484,7 +502,7 @@
                         <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
                     </svg>
                 </span>
-                <h3>Import Image</h3>
+                <h3>Import Background Image</h3>
                 <p>
                     Import an image to use as a background.
                 </p>
@@ -499,7 +517,7 @@
                 </span>
                 <h3>Import Logo Image</h3>
                 <p>
-                    Same as Import Image, but its layer is on top of everything else (video and image),
+                    Same as Import Background Image, but its layer is on top of everything else (video and background image),
                     suitable for using as a logo.
                 </p>
             </article>
