@@ -18,6 +18,8 @@
 
     <link rel="stylesheet" href="style.css">
 
+    <link rel="icon" type="image/png" href="images/FKM_LOGO.png">
+
     <style>
         .project-github-button {
             display: inline-flex;
@@ -50,6 +52,18 @@
             outline: 2px solid currentColor;
             outline-offset: 4px;
         }
+
+        .hero-title {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .hero-logo {
+            width: 64px;
+            height: 64px;
+            flex: 0 0 auto;
+        }
     </style>
 </head>
 
@@ -60,7 +74,10 @@
 
         <div class="hero-content">
 
-            <h1>FastKaraMaker</h1>
+            <div class="hero-title">
+                <img class="hero-logo" src="images/FKM_LOGO.png" alt="" width="64" height="64">
+                <h1>FastKaraMaker</h1>
+            </div>
 
             <p>
                 A simple karaoke maker for Linux and Windows. Time your lyrics and create karaoke videos.
