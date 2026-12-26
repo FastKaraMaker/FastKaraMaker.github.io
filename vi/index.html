@@ -64,6 +64,18 @@
             height: 100px;
             flex: 0 0 auto;
         }
+
+        /* Mobile: logo ở trên, tên phần mềm xuống dòng dưới */
+        @media (max-width: 600px) {
+            .hero-title {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-title h1 {
+                font-size: clamp(1.75rem, 10vw, 3.5rem);
+            }
+        }
     </style>
 </head>
 
@@ -580,6 +592,20 @@
                     Các tính năng cốt lõi của phần mềm cũng giúp bạn tạo file phụ đề.
                     Thường nên dùng với chế độ ghi “theo dòng”
                     (theo từng từ vẫn được nhưng không cần thiết).
+                </p>
+            </article>
+            <article data-reveal="up">
+                <span class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M9 18V5l12-2v13" />
+                        <circle cx="6" cy="18" r="3" />
+                        <circle cx="18" cy="16" r="3" />
+                    </svg>
+                </span>
+                <h3>Xuất file .LRC</h3>
+                <p>
+                    Xuất lời đã canh thời gian thành file .lrc, để các trình nghe nhạc có hỗ trợ
+                    hiển thị lời chạy theo bài hát.
                 </p>
             </article>
         </div>
